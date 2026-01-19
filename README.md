@@ -3,6 +3,11 @@
 ELIGIBL is a **single-page demo MVP** that simplifies loan intake, eligibility evaluation, and loan officer review using a structured, automated, and user-friendly workflow.  
 The system is designed to reduce manual effort for banks while giving applicants real-time clarity on loan eligibility and application status.
 
+## 🌐 Live 
+
+🔗 **Deployed Application:**  
+https://eligibl-ai.vercel.app/
+
 ---
 
 ## 🚀 Problem Statement
